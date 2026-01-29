@@ -1,0 +1,1 @@
+# Istisnoli-holatlarni-dasturlash-try-except-
